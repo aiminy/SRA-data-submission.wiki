@@ -10,7 +10,7 @@ SRA data submission is a tedious process. The submitter needs to read the whole 
 
 1. Based on the information you got from paper,create biosample
 
-1. Based on the information you got from paper, create the metadata files(Model.organism.animal.1.0.xlsx in data directory) for the sample
+1. Based on the information you got from paper, create the metadata files(Model.organism.animal.1.0.xlsx and SRA_metadata_acc.xlsx in data directory) for the sample
 
 1. Install aspera for enabling to upload large files in a batch manner
 
