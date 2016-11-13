@@ -10,6 +10,14 @@ SRA data submission is a tedious process. The submitter needs to read the whole 
 
 1. Based on the information you got from paper,create biosample
 
-1. Based on the information you got from paper, create the metadata files for the sample
+1. Based on the information you got from paper, create the metadata files(Model.organism.animal.1.0.xlsx in data directory) for the sample
 
 1. Install aspera for enabling to upload large files in a batch manner
+
+1. R CMD build SraSubmitter
+1. R CMD INSATLL SraSubmitter_0.1.0_R_x86_64-pc-linux-gnu.tar.gz
+
+
+`library(SraSubmitter)
+CallBash()'
+
