@@ -10,6 +10,6 @@ SRA data submission is a tedious process. The submitter needs to read the whole 
 
 1. Based on the information you got from paper,create biosample
 
+1. Based on the information you got from paper, create the metadata files for the sample
 
-
-
+1. Install aspera for enabling to upload large files in a batch manner
