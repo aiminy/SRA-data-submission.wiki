@@ -17,6 +17,8 @@ SRA data submission is a tedious process. The submitter needs to read the whole 
 1. R CMD build SraSubmitter
 1. R CMD INSATLL SraSubmitter_0.1.0_R_x86_64-pc-linux-gnu.tar.gz
 
+After this, run the follwoing:
+
 
    `library(SraSubmitter)`
    
