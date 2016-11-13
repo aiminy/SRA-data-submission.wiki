@@ -12,9 +12,7 @@ SRA data submission is a tedious process. The submitter needs to read the whole 
 
 1. Based on the information you got from the paper, create the metadata files(Model.organism.animal.1.0.xlsx and SRA_metadata_acc.xlsx in data directory) for the samples
 
-Download and install Aspera Connect software from: http://downloads.asperasoft.com/connect2/.
-1. Install aspera for enabling to upload large files in a batch manner
-
+1. Download and install Aspera Connect software from: http://downloads.asperasoft.com/connect2/ for enabling to upload large files in a batch manner
 
 1. R CMD build SraSubmitter
 
