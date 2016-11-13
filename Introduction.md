@@ -2,8 +2,14 @@ Welcome to the SRA-data-submission wiki!
 
 This wiki includes step-by-step introduction for SRA data submission. 
 
-SRA data submission is Sa tedious process
-Create bioproject
+SRA data submission is a tedious process. The submitter needs to read the whole paper manuscript that the biologists will publish and perform data curation. So the process usually include the following steps:
 
-Create biosample
+1. Read the paper manuscript
+
+1. Based on the information you got from paper,create bioproject
+
+1. Based on the information you got from paper,create biosample
+
+
+
 
